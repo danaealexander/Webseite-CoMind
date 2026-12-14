@@ -46,7 +46,7 @@ header:
 
 footer:
   copyright:
-    notice: '© {year} CoMind Lab, University of Bern.'
+    notice: '© {year} CoMind Lab, University of Basel.'
     license:
       enable: false
       allow_derivatives: false
