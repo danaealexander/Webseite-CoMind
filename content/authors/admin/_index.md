@@ -15,8 +15,8 @@ role: SNSF Starting Grant Professor
 
 # Organizations/Affiliations
 organizations:
-  - name: University of Bern
-    url: 'https://www.unibe.ch/'
+  - name: University of Basel
+    url: 'https://www.unibas.ch/'
 
 interests:
   - Collaborative decision-making
@@ -43,7 +43,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:juliane.kaemmer@unibe.ch'
+    link: 'mailto:juliane.kaemmer@usb.ch'
   - icon: linkedin
     icon_pack: fab
     link: 'https://www.linkedin.com/in/juliane-k%C3%A4mmer-4926b81b3/'
