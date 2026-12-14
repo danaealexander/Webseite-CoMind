@@ -8,12 +8,12 @@ If you are interested in the work we do, joining the group or collaborating, ple
 
 **Prof. Dr. Juliane Kämmer**
 
-[University of Bern](https://www.unibe.ch/)  
-[Department for Emergency Medicine](https://notfallmedizin.insel.ch/de/lehre-und-forschung/forschungsschwerpunkte-und-gruppen)  
-[CoMind Lab](https://notfallmedizin.insel.ch/de/lehre-und-forschung/forschungsschwerpunkte-und-gruppen/diagnostic-quality-lab/comind)  
-Rosenbühlgasse 27  
-3010 Bern  
+[University of Basel](https://www.unibas.ch/)  
+[Department for Emergency Medicine](https://www.unispital-basel.ch/en/notfallzentrum/forschung-notfallzentrum)  
+CoMind Lab 
+Petersgraben 2 
+4031 Basel  
 Switzerland  
  📞 [ +41 31 632 57 01 ](tel:+41316325701)  
- ✉️ [ juliane.kaemmer@unibe.ch ](mailto:juliane.kaemmer@unibe.ch)
+ ✉️ [ juliane.kaemmer@usb.ch ](mailto:juliane.kaemmer@usb.ch)
 
