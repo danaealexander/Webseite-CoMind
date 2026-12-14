@@ -1,7 +1,7 @@
 ---
 title: 'Diagnosis as a social process: benefits of classic ethnographic practices and some practical considerations'
 authors:
-- Maike Isaac
+- isaac
 - Wolf E. Hautz
 - Sonja Guglielmetti
 - Juliane E. Kämmer
