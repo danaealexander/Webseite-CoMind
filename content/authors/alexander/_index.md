@@ -62,4 +62,4 @@ After completing her bachelor's degree in social sciences, Danaé is currently s
 
 In her Bachelor's thesis, she investigated the question of why women in Switzerland continue to work after the reference age. Alongside her studies, Danaé worked as an assistant at the Department of Social Sciences and the Institute of Sociology at the University of Bern. As a student assistant, Danaé supports the CoMind Lab's ethnography team with data management and data analysis.
 
-Danaé worked for the group until the End of 2026.
+Danaé worked in the group until the End of 2026.
