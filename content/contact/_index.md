@@ -10,7 +10,7 @@ If you are interested in the work we do, joining the group or collaborating, ple
 
 [University of Basel](https://www.unibas.ch/)  
 [Department for Emergency Medicine](https://www.unispital-basel.ch/en/notfallzentrum/forschung-notfallzentrum)  
-CoMind Lab 
+CoMind Lab    
 Petersgraben 2 
 4031 Basel  
 Switzerland  
