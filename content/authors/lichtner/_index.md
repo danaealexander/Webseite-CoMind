@@ -42,7 +42,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:lukas.lichtner@extern.insel.ch'
+    link: 'mailto:lukas.lichtner@usb.ch'
   - icon: linkedin
     icon_pack: fab
     link: 'https://ch.linkedin.com/in/lukas-lichtner-3017232a0'
