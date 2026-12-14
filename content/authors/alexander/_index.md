@@ -56,7 +56,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Team members
+  - Past members
 ---
 After completing her bachelor's degree in social sciences, Danaé is currently studying for a master's degree in sociology at the Institute of Sociology at the University of Bern. Danaé is interested in qualitative research methods and their application to research various sociological questions. In particular, Danaé is interested in the sociology of work and in researching inequalities that manifest themselves both in the construction of professions and in everyday working life itself. 
 
