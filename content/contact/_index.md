@@ -13,7 +13,6 @@ If you are interested in the work we do, joining the group or collaborating, ple
 CoMind Lab    
 Petersgraben 2 
 4031 Basel  
-Switzerland  
- 📞 [ +41 31 632 57 01 ](tel:+41316325701)  
+Switzerland    
  ✉️ [ juliane.kaemmer@usb.ch ](mailto:juliane.kaemmer@usb.ch)
 
