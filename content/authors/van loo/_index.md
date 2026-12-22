@@ -46,6 +46,6 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 
 user_groups:
-  - Team members
+  - Past members
 ---
 Peggy van Loo is Assistant to the Head of Research and Tele-Emergency Medicine and supports the team in administrative and research coordination.
