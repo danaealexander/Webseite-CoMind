@@ -15,8 +15,8 @@ role: Research Assistant
 
 # Organizations/Affiliations
 organizations:
-  - name: University of Bern
-    url: 'https://www.unibe.ch/'
+  - name: University of Basel
+    url: 'https://www.unibas.ch/'
 
 interests:
   - Expert fields
