@@ -59,7 +59,7 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Team members
+  - Past members
 ---
 Simone is studying for a Master's degree in psychology on the second educational path with a focus on clinical psychology and psychotherapy at the University of Bern. As a qualified nurse FH, she has many years of professional experience in various specialist areas and institutions. 
 
